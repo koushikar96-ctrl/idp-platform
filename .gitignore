@@ -1,0 +1,24 @@
+# Environment and credentials
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+backend/.pytest_cache/
+backend/.venv/
+
+# Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Runtime document data and generated assets
+data/
+backend/data/
+*.log
+
+# Generated review artifacts
+idp_review.pptx
